@@ -46,3 +46,10 @@ shown by `tests/flow.rs::test_view_detects_long_and_double` (screenshot
 
 `rosie_buttons::{keymap, format, press}` are UI-free; `app` holds the Rosie UI;
 `code_for` maps a platform `Key` to a synthetic evdev code. The icon is `icon.svg`.
+
+## Releases
+
+A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`) is tested, built and
+released here as `v<version>` by the workflow all of Rosie's apps share
+([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
+index rosie-apps keeps, takes the latest release from here.

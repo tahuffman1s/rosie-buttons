@@ -1,7 +1,7 @@
 # keymap.toml (proposal)
 
 **Status: proposal to Rosie's maintainer.** Nothing here is implemented in Rosie yet.
-The `rosie-buttons` crate (apps/buttons) implements this format (parse, validate,
+The `rosie-buttons` crate (this repository) implements this format (parse, validate,
 serialize, press resolution) so Rosie can either depend on it or port the rules.
 
 File: `/mnt/ext1/eros/keymap.toml`. Rosie reads it at start-up and when the Buttons app
