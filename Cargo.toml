@@ -1,6 +1,6 @@
 [package]
 name = "rosie-buttons"
-version = "0.2.4"
+version = "0.2.5"
 edition = "2021"
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/tahuffman1s/rosie-buttons"
@@ -13,7 +13,7 @@ name = "buttons"
 path = "src/main.rs"
 
 [dependencies]
-rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "3198546a0c95" }
+rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "2141b4f5381c" }
 
 [dev-dependencies]
 png = "0.18"
